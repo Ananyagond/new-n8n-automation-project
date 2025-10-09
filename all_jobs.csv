@@ -1,0 +1,363 @@
+title,budget,location,link,description,keywords_match,budget_num,location_match
+Proton.ai: Senior Backend Engineer,"$50,000",Us,https://weworkremotely.com/remote-jobs/proton-ai-senior-backend-engineer,"Headquarters: Cambridge, MA 
+    URL: https://proton.ai
+
+About Us:The wholesale distribution industry is ready for a revolution, and Proton is leading the charge. The world relies on distributors to sell nearly every physical product, but despite its massive contribution to the global economy, this industry has been left behind in terms of technology. Proton is changing that. With AI-powered sales software, we’re breaking through the complexity of selling millions of products and making it easier for distributors to anticipate customer needs. Our mission is to bring the distribution industry into the modern age and the results speak for themselves. Distributors using Proton see 10x ROI, faster new hire ramp-up, and happier sales teams.In 2022, we raised a $20M Series A backed by Felicis Ventures (investors in Twitch, Shopify, Opendoor, and many others) and Battery Ventures. This year, we’re laser-focused on driving customer growth. If you’re excited about the opportunity to wear multiple hats, and continuously learn and experiment, now’s the time to join the Proton team.The Role:Proton is looking for an experienced Senior Backend Engineer to join our fast-growing SaaS team! Reporting directly to the Director of Engineering, the Senior Backend Engineer will drive the technical development of the Proton.ai product and platform. In this role, you will be working with the engineering team to help us build a scalable, customizable, performant and secure application.We're looking for someone technical with a deep understanding and curiosity of modern tech stacks and systems that will help us choose and implement solutions that benefit the future of our engineering.  Proton collaborates with Oyster HR to hire international employees as full time (long term) contractors within our company. Gross Salary range is $50,000 - $70,000  USD annually, based on experience level.  What you’ll do: Feature Development:  Spearhead the backend coding of new features while helping the Product team understand complexity and tradeoffs. Developing across the entire full stack of our product, driving features from idea to production and rapidly delivering value to our customers that makes a real impact.  Team Collaboration: Be part of a cross-functional team, including software engineering, infrastructure, backend, frontend, and devops, to provide architectural guidance, making sure the stack decisions being made support our future growth. Enterprise Customizability: Leverage your experience with enterprise applications to tailor our solutions to the unique needs of our corporate customers.Performance and Reliability: Share your expertise in building high-performance, reliable applications, contributing to end-to-end architecture and data flow discussions. You'll be a great fit for this role if: Proven experience as a principal engineer or similar in startup environments, with a focus on building scalable SaaS solutions. 7+ years of experience building and deploying scalable SaaS applications5+ years of experience with backend technologies preferably Python or Go, but C# or Java are acceptableTrack record of successful product architecture decisions and system improvements with a large focus on secure coding practices and standards to meet the needs of enterprise class customers and their data.Deep understanding of cloud-native technologies and concepts such as cloud providers, databases, application performance, scalability and securityCuriosity for new technologies. You’re someone who actively seeks to stay informed about the latest frameworks, software advancements, and tools utilized by industry peers. You like contrasting and comparing technologies to find why one fits better for certain use-cases than the other. Experience with enterprise applications is highly preferred.Exceptional communication skills for conveying complex technical concepts to diverse stakeholders.Current Tech StackBackend Elasticsearch & Redis as the main databasesActively migrating to SQL as primary database API service in Python running in Kubernetes Daily pre-computations run in Airflow Machine learning  AI models - neural networks  Machine Learning Eng focused on experimenting with ways to improve existing models, building new models - training and developing models and deploying them Frontend Vue.js 3/Nuxt 3Migrating Vue Component frameworks from ElementPlus/iView to VuetifyDocker and kubernetes to deploy Github Actions for CIWhile we have a well-established tech stack, we welcome highly skilled developers who are passionate about learning and expanding their skill set. Don't have experience with everything listed here, but eager to learn? If so, we encourage you to apply!Benefits:Competitive Salaries + Company Stock Options - we want to pay you well (and equitably!) and make you feel like an owner.  Flexible Schedule - we think high levels of autonomy, responsibility, and working asynchronously foster an amazing workplace.Biannual Company Paid Off-sites - time for us to be together, brainstorm, and make magic happen.
+To apply: https://weworkremotely.com/remote-jobs/proton-ai-senior-backend-engineer",True,50000,True
+DynamiCare Health: Full-Stack Engineer,"$95,000",US,https://weworkremotely.com/remote-jobs/dynamicare-health-full-stack-engineer,"Headquarters: Boston, MA, USA
+    URL: https://dynamicarehealth.com
+
+Role Details & Compensation:
+
+Annual salary range: $95,000–$115,000, plus equity
+Unlimited PTO policy and a flexible work schedule
+This position is 100% remote, and applicants must be located in the United States.
+While the majority of your work will be performed during regular business hours, this role may occasionally require availability outside typical business hours.
+Please note: DynamiCare Health does not currently offer medical benefits. While we plan to make this a benefit soon, it is not available at this time.
+Remote - Full time
+Must be physically located in the USA
+Must be authorized to work in the USA with no sponsorship required
+
+ 
+About Us
+DynamiCare Health is a digital therapeutics startup that helps people overcome addiction. In 8 peer-reviewed publications, DynamiCare increased quit rates for opioids, stimulants, alcohol, and tobacco by 2-4x compared to typical treatment. DynamiCare has won FDA Breakthrough Status and is already breaking into U.S. healthcare system reimbursement with partners that include the State of Rhode Island, Allegheny County of Pennsylvania, BCBS of Massachusetts, Horizon BCBSNJ, Spring Health, and Cityblock Health. 
+We understand that recovery isn't one-size-fits-all, which is why our platform provides the flexibility and continuous support needed for sustainable behavior change. We're transforming addiction care and helping more people reclaim their lives from substance use disorders. Through the Digital Recovery Platform, DynamiCare is bringing proven therapeutic approaches into the digital age, making recovery support available whenever and wherever our members need it most.
+ 
+About the job
+Working as a Full-Stack Engineer at DynamiCare, you'll join a fully remote Agile team to design, build, and maintain secure, evidence-based applications. Since we're a small business, you'll have the opportunity to wear many different hats related to DevOps, Security, and other engineering-related fields. 
+As the primary developer at DynamiCare, you'll have ownership over the codebase, making this a huge opportunity for impact. There will also be room for growth in terms of leadership as the team expands, with potential to shape practices, mentor future developers, and take on greater responsibility in technical decision-making.
+We are currently striving to expand our user base and increase retention rates, with a Series A funding round on the horizon. We use a Ruby on Rails application, which powers multiple subdomains and includes a REST API that supports our member-facing React Native mobile app, as well as an Analytics application utilizing ActionView, React, and Stimulus.
+We believe DynamiCare is a great place to work. You'll collaborate in real time to make informed product decisions and play an active role in shaping the company's direction every day. We value your time and mental well-being, and we offer flexibility in working hours and time off. While there may be times when you need to jump in to resolve a critical bug, we strive to stay calm, focus on the root cause, and improve our workflows rather than place blame.
+Here are some examples of the work you might be doing at DynamiCare:
+
+Monitoring and responding to mobile and server package vulnerabilities, applying patches promptly, and evaluating whether they pose any risk to our users.
+Refactor Rails models to enhance feature development and data processing efficiency.
+Improve our appointment tracking features to include recurring appointments.
+Maintaining a probability engine used to schedule substance tests, ensuring functionality by writing a comprehensive suite of unit and integration tests.
+Building new serializers in Rails to help export data in XLSX or CSV format so that our team has insights on key metrics.
+Creating and maintaining new background jobs to improve the scalability and performance of our application.
+Ensuring data security, privacy, and compliance with HIPAA.
+
+ 
+About you
+We’re seeking a candidate with a passion for technology and a motivation to make the world a better place.
+Your primary responsibilities will include full-stack development, DevOps, and maintaining strong data security across our platform. You should have at least three years of experience with our core frameworks: Ruby on Rails and React Native. Experience deploying and managing applications using CircleCI, Aptible, and AWS is especially valuable.
+Experience working within the confines of HIPAA and 42 CFR Part 2 is a strong plus, given the sensitive nature of our work. We’re also looking for someone familiar with Agile development, particularly Scrum and sprint-based workflows. Proficiency with collaboration and project management tools like Asana, Confluence, and Jira is important for staying aligned with the team.
+Even though you’re experienced, we don’t expect you to hit the ground running on day one. We value thoughtful onboarding and provide you with the time and support needed to learn our systems and processes. Strong communication is essential here, whether you're debugging code, collaborating with designers, or explaining technical concepts to non-technical teammates. 
+We also foster a collaborative environment where every voice is heard, and respectful dialogue and constructive feedback are encouraged. Our shared goal is to build a product that helps people recover from addiction, and we believe that happens best when everyone works together with openness and clarity.
+A Computer Science degree or equivalent is not required for this position. If you have the chops and the skills needed to do the job well, that’s all that matters.
+While you’ll report to our Director of IT & Engineering, we strongly believe in autonomy here at DynamiCare. It’s vital that you know how to manage your time, and we trust that you will as well. Investing the time and effort here will help advance your career and expose you to new and exciting challenges.
+This position is remote and operates on Eastern Time. You’re free to work wherever you succeed the most: whether it be at home or in a coffee shop. We are hiring from anywhere in the United States.
+ 
+Tech Stack
+
+Mobile
+
+React Native using Expo
+SDK Integrations
+
+
+Server 
+
+Ruby on Rails
+AWS
+
+S3
+QuickSight
+
+
+Aptible
+PostgreSQL
+
+
+Data Security
+
+HIPAA Compliance
+
+
+DevOps
+
+GitHub
+CircleCI
+Docker
+Datadog
+Sentry
+
+
+
+ 
+How to apply
+Please submit your application with a resume, a GitHub link, and a cover letter that tells us who you are and what you can offer to DynamiCare, as well as our company’s role in your career and future.
+Interview Process
+We aim to make a hiring decision by August 31, 2025. All interviews will be conducted over Zoom. The process includes four stages:
+
+Initial Screening – A brief call to learn more about your background and interest in the role.
+Interview with Direct Manager – A deeper discussion about your experience and technical alignment with the team.
+Interview with CEO and Head of Product Design – Focused on company vision, product thinking, and cross-functional collaboration.
+Coding Challenge – A live technical exercise to evaluate your problem-solving skills and coding approach.
+
+We value your time and strive to keep the process efficient, respectful, and transparent. You can expect each interview stage to be scheduled approximately 24–48 hours apart during business days.
+To apply: https://weworkremotely.com/remote-jobs/dynamicare-health-full-stack-engineer",True,95000,True
+Lemon.io: Senior Blockchain Developer,N/A,New York,https://weworkremotely.com/remote-jobs/lemon-io-senior-blockchain-developer,"Headquarters: New York, NY
+    URL: https://lemon.io
+
+Are you a talented Senior Developer looking for a remote job that lets you showcase your skills and earn competitive compensation? Look no further than Lemon.io — the marketplace that connects you with hand‑picked startups in the US and Europe.
+What we offer:
+
+The rate depends on your seniority level, skills and experience. We've already paid out over $11M to our engineers.
+No more hunting for clients or negotiating rates — let us handle the business side of things so you can focus on what you do best.
+We'll manually find the best project for you according to your skills and preferences.
+Choose a schedule that works best for you. It’s possible to communicate async or minimally overlap within team working hours.
+We respect your seniority so you can expect no micromanagement or screen trackers.
+Communicate directly with the clients. Most of them have technical backgrounds. Sounds good, yeah?
+We will support you from the time you submit the application throughout all cooperation stages.
+Most of our projects involve working in a fast-paced startup environment. We hope you like it as much as we do.
+Through our community, we will connect you with the best developers from more than 50 countries.
+
+Requirements – Senior Blockchain Developer:
+
+4+ years of software development experience.
+4+ years of commercial experience with React, React Native, Node, or Python.
+3+ years of expertise with Smart Contracts, Solidity, Ethereum, Web3, or Ethers.js is a must.
+
+Other requirements:
+
+Strong technical skills: as a Senior Developer, you are expected to be able to create projects from scratch and have a deep understanding of application architecture.
+Clear and effective communication in English — advanced ability to discuss business tasks, justify decisions, and communicate issues. Good self-presentation is also essential for upcoming client calls.
+Strong self-organizational skills — ability to work full-time remotely with no supervision.
+Reliability — we want to trust you and expect that you won’t let us and the client down.
+Adaptability and Flexibility — the ability to onboard the project promptly after accepting it and start delivering results quickly.
+
+We have multiple projects available for Senior Developers. If you have 4+ years of commercial software development experience and are proficient in any of the following areas — Data Engineering, React & Python, React & Node, React & Node, React & Python, React Native & Node, MLOps — we’d be happy to connect and match you with a suitable project.
+Sounds good for you? Apply!
+If your experience matches our requirements, be ready for the next steps:
+
+VideoAsk — watch a short video about our startup, up to 10 minutes.
+Complete your profile on our website.
+30-minute screening call.
+Technical interview.
+Feedback.
+Magic Box (we are looking for the best project for you).
+
+P.S. We work with developers from 71+ countries in different regions: Europe, LATAM, the U.S (if you are an owner of W-9 ben form), Canada, Asia (Japan, Singapore, South Korea, Philippines, Indonesia), Oceania (Australia, New Zealand, Papua New Guinea), and the the UK. However, we have some exceptions.
+At the moment, we DON’T have a legal basis to accept applicants from the following countries:
+
+European: Iceland, Liechtenstein, Kosovo, Belarus, Russia, and Serbia.
+Latin America: Cuba and Nicaragua
+Most Asian countries and Africa.
+
+We expand and shorten the list of exemptions regularly.
+Do you represent a company with engineers who match the description and want to collaborate with us through staff augmentation? Then register here.
+To apply: https://weworkremotely.com/remote-jobs/lemon-io-senior-blockchain-developer",True,0,False
+Mobena: Frontend Engineer,N/A,New York,https://weworkremotely.com/remote-jobs/mobena-frontend-engineer,"Headquarters: New York, NY
+    URL: https://mobena.co/
+
+Mobena is a three-person, remote-first startup building the “evolution” of multi-generational tax/estate planning software, targeting the advisors of America’s 2 million wealthiest families. We’re currently hiring our first dedicated UI Engineer to “own” the frontend of our flagship product, Mobena Evolution, for which we have little to no frontend code. You’ll work directly with our backend/algorithm-focused CTO, as well as our designer-founder, to turn evolving Figma concepts into fast, maintainable, and scalable user interfaces.
+What You’ll Do
+
+Choose and justify the frameworks and tools that best fit our needs.
+
+We have some holdover prototype code in Vite JS, but you can take it or leave it; all of our Figma concepts are new.
+The backend is a standard HTTP API. We are open to everything from established web stacks (React, Angular, Svelte, Vite) to cross-platform or native solutions (Qt, WASM, .NET MAUI, Tauri, Electron, Tk)—literally anything, if you can convince us it’s the right choice.
+
+Build our UI from the ground up, establishing clear, maintainable patterns for components, state management, styling, testing, performance, and accessibility.
+Collaborate to refine and sometimes re-frame existing screen designs in Figma.
+Connect the frontend to our APIs (REST, GraphQL, or similar).
+Lay groundwork for future mobile clients; however, experience in this regard is a plus rather than a requirement.
+
+About You
+
+You’ve shipped an interactive application—web, desktop, or mobile—via coursework, open source, side project or professional work.
+You care about usability and design quality. (That is, you care about the user.)
+You learn by doing: building things rather than sitting in committee.
+You are happy to say I don’t know. We try to cultivate “beginner’s mind” at Mobena—it helps us avoid conventional traps and groupthink. The first step of thinking like a beginner is acknowledging your own ignorance! 😊
+You can defend your technical choices in clear English, and can take credit for your successes as well your mistakes.
+You are comfortable in an early-stage, collaborative environment.
+
+To apply: https://weworkremotely.com/remote-jobs/mobena-frontend-engineer",True,0,False
+Commure/Athelas: Senior Software Engineer - BRAZIL,N/A,Brazil,https://weworkremotely.com/remote-jobs/commure-athelas-senior-software-engineer-brazil,"Headquarters: Mountain View, CA
+    URL: https://commure.com
+
+About the Role
+This role will focus on driving the design and implementation of general software that empowers our operations teams to better serve our healthcare providers, thus giving them more time to focus on patients and deliver better services. We are looking for someone with a minimum of two years of software engineering experience.
+What You’ll Do
+
+
+Build end-to-end products to to scale and empower our operations teams
+
+
+Be a part of a tremendously fast-paced team that celebrates fast execution and decision
+
+
+Work across the entire software stack
+
+
+Work with a stack that includes Python, Vue, React Native, Flask, and other frameworks
+
+
+What You Have
+
+
+At least five years of production software engineering experience
+
+
+Expert in Python
+
+
+Able to work on both frontend (JavaScript, TypeScript, React) and backend (Python) in general and deliver product end-to-end
+
+
+Basic understanding of cloud solutions (GCP, Docker, Kubernetes)
+
+
+Familiarity with modern software development methodologies and cycles
+
+
+Understand standard web-based technologies, such as restful standards and relational databases (eg, PostgreSQL)
+
+
+Have a strong product engineering sense with a can-do builder attitude
+
+
+Able to identify opportunities to improve the current process
+
+
+Strong proficiency in the English language, including the ability to articulate ideas clearly and concisely in both verbal and written formats.
+
+
+Bonus Points If You Have
+
+
+Having worked on greenfield projects before, build and ship products from scratch
+
+
+Worked in the healthcare industry before
+
+
+Experience working in a fast pace environment (we ship fast)
+
+
+Remote work experience
+
+
+Familiarity with BI software
+
+
+The first stage will be a basic take-home assessment. Once we review the submission and the feedback is positive, we will contact you to schedule the first interview.
+ 
+Note: You will not be eligible for benefits as an international contractor at this time.
+ 
+Why you’ll love working at Commure + Athelas:
+
+
+Highly Driven Team: We work hard and fast for exceptional results, knowing we’re doing mission-driven work to transform the country’s largest sector. 
+
+
+Strong Backing: We are backed by top investors including General Catalyst, Sequoia, Y Combinator, Lux, Human Capital, 8VC, Greenoaks Capital and Elad Gil. 
+
+
+Incredible Growth: Prior to our merger, Commure and Athelas had independently grown more than 500% YoY for three consecutive years. We’ve achieved Series D funding, have an industry-leading runway, and continue to scale rapidly. 
+
+
+To apply: https://weworkremotely.com/remote-jobs/commure-athelas-senior-software-engineer-brazil",True,0,False
+Meo Health: Founding CTO - Mobile Software Engineer,N/A,Canada,https://weworkremotely.com/remote-jobs/meo-health-founding-cto-mobile-software-engineer,"Headquarters: Canada 
+    URL: http://www.meohealth.com
+
+We’re hiring a self-starting Full-Stack Engineer with 7+ years of experience in React Native, Node.js, and JavaScript — or the ability to quickly ramp up on these technologies. You’ll join a small, fast-moving team working directly with our Head of Engineering. No micromanagement here — just clear sprint goals every two weeks. 
+ 
+What you’ll do:
+
+
+Tackle complex technical challenges, including applying AI to solve real-world problems
+
+
+Contribute as an individual contributor across the stack — front end and back end
+
+
+Leverage AI tools to automate workflows and ship high-quality, production-ready code quickly
+
+
+Collaborate in a lean, startup environment with autonomy and ownership
+
+Grow the engineering team, hire, and set the culture 
+
+ 
+What we’re looking for:
+
+
+Strong problem-solving skills and a passion for coding
+
+
+Solid full-stack experience (React Native, Node.js, JavaScript)
+
+
+Background in Series A+ or later-stage venture-backed startups
+
+
+Experience (or excitement to learn) working with LLM-based features (voice agent) — a strong plus
+
+You love mission driven companies and care about saving lives with a digital health app changing the world. 
+Candidate must be based in Canada. Open to europe but salary compensation will be affected. 
+Large equity package (between 1 to 8% of the company) in addition to base salary worth 500K to 1.5M today. 
+
+ 
+ 
+
+ 
+To apply: https://weworkremotely.com/remote-jobs/meo-health-founding-cto-mobile-software-engineer",True,0,True
+Proxify AB: Senior React Native Developer,N/A,us,https://weworkremotely.com/remote-jobs/proxify-ab-senior-react-native-developer-5,"Headquarters: Sweden
+    URL: http://career.proxify.io
+
+
+The Role:
+ 
+We are looking for a Senior React Native Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.
+ 
+What we are looking for:
+
++5 years of professional experience working with React Native.
++2 years of professional software development experience.
+Deep understanding of React Native best practices and a commitment to follow them.
+Ability to work through new and difficult React Native issues and contribute to libraries as needed.
+Ability to create and maintain continuous integration and delivery of React Native applications.
+Team spirit: strong communication skills to collaborate with various stakeholders.
+Good time-management skills.
+Ability to work with minimal supervision.
+Intermediate-advanced English level.
+Located in CET timezone (+/- 3 hours), we are unable to consider applications from candidates in other time zones.
+
+ 
+Nice-to-have:
+
+Experience working with Swift, Objective C, and / or Java.
+
+ 
+Responsibilities:
+
+Architect, build, and maintain excellent React Native applications with clean code.
+Implement pixel-perfect UI's that match designs.
+Implement clean, modern, smooth animations and transitions that provide an excellent user experience.
+Integrate third-party API's.
+Write unit and integration tests.
+Release applications to the Apple and Google Play stores.
+Work with native modules when required.
+
+
+What we offer:
+ 
+Get paid, not played
+No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.
+Predictable project hours
+Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.
+Flex days, so you can recharge
+Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.
+Career-accelerating positions at cutting-edge companies
+Discover exclusive long-term remote positions at the world's most exciting companies.
+Hand-picked opportunities just for you
+Skip the typical recruitment roadblocks and biases with personally matched positions.
+One seamless process, multiple opportunities
+A one-time contracting process for endless opportunities, with no extra assessments.
+Compensation
+Enjoy the same pay, every month with positions landed through Proxify.
+
+To apply: https://weworkremotely.com/remote-jobs/proxify-ab-senior-react-native-developer-5",True,0,True

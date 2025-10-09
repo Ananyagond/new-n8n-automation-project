@@ -1,6 +1,6 @@
-selenium
 beautifulsoup4
 pandas
 requests
-webdriver-manager
-schedule  # Optional for local scheduling
+lxml
+schedule
+apscheduler
